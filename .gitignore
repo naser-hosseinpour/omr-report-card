@@ -1,0 +1,6 @@
+*.pdf
+*_natayej*.xlsx
+check_*/
+_logo_small.png
+logo.png
+__pycache__/
